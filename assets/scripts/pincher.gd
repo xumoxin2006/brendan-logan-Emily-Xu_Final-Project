@@ -1,7 +1,7 @@
 extends CharacterBody2D
 class_name Pincher;
 
-@export var speed: float = 30;
+@export var speed: float = 40;
 @export var jump_height: float = -220;
 @export var knockback: Vector2 = Vector2(200, 200);
 

@@ -4,8 +4,9 @@ class_name Player;
 @export var hp: int = 3;
 @export var speed: float = 80;
 @export var jump_speed: float = -200;
-@export var dash_speed: float = 110;
+@export var dash_speed: float = 130;
 @export var dash_lift: float = 50;
+@export var grounded_dash_damp: float = 50;
 @export var acceleration: float = 0.12;
 @export var deceleration: float = 0.3;
 
@@ -91,9 +92,9 @@ func platformer_movement(dt: float) -> void:
 		dash_length.start();
 		
 		if Input.is_action_pressed("Right"):
-			velocity.x+=dash_speed;
+			velocity.x+=(dash_speed - (grounded_dash_damp if is_on_floor() else 0));
 		elif Input.is_action_pressed("Left"):
-			velocity.x-=dash_speed;
+			velocity.x-=(dash_speed - (grounded_dash_damp if is_on_floor() else 0));
 			
 		if (velocity.y != 0):
 			velocity.y -= dash_lift;
