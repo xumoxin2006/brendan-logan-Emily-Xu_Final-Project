@@ -12,10 +12,12 @@ ability = null
 
 [node name="Area2D" type="Area2D" parent="." unique_id=236214347]
 scale = Vector2(0.1, 0.1)
+collision_layer = 0
+collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1800539317]
-position = Vector2(-7.152556e-06, -7.152556e-06)
-scale = Vector2(0.9999998, 0.9999998)
+position = Vector2(-7.1525556e-06, -7.1525556e-06)
+scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("RectangleShape2D_0bojm")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1515731110]
