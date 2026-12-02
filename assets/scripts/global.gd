@@ -1,7 +1,7 @@
 extends Node2D
 class_name Globals
 
-static var unlocked_dash: bool = true;
+static var unlocked_dash: bool = false;
 static var max_jumps: int = 1;
 
 # level value structured like (y,x), y & x starting at 1
