@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbe8x504labxt"
-path="res://.godot/imported/background_grass.png-87a5a46144491fd104cd2e27cd296bca.ctex"
+uid="uid://bq6c2iiltq2pr"
+path="res://.godot/imported/double_jump.png-85feded0f52e03c104ea52240bb3397b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/backgrounds/background_grass.png"
-dest_files=["res://.godot/imported/background_grass.png-87a5a46144491fd104cd2e27cd296bca.ctex"]
+source_file="res://assets/sprites/double_jump.png"
+dest_files=["res://.godot/imported/double_jump.png-85feded0f52e03c104ea52240bb3397b.ctex"]
 
 [params]
 

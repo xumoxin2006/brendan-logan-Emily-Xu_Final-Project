@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://4jlh8qwf4lpn"]
 
-[ext_resource type="Texture2D" uid="uid://crdkp2h2k2uh5" path="res://icon.svg" id="1_jea0t"]
 [ext_resource type="Script" uid="uid://274dlg72g0n1" path="res://assets/scripts/ability.gd" id="1_s3fsb"]
+[ext_resource type="Texture2D" uid="uid://coyclrwiouuam" path="res://assets/sprites/dash.png" id="3_jc22j"]
+[ext_resource type="Texture2D" uid="uid://bq6c2iiltq2pr" path="res://assets/sprites/double_jump.png" id="4_lagu1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0bojm"]
 size = Vector2(120, 120)
 
 [node name="Ability" type="Node2D" unique_id=1023075944]
 script = ExtResource("1_s3fsb")
-ability = null
 
 [node name="Area2D" type="Area2D" parent="." unique_id=236214347]
 scale = Vector2(0.1, 0.1)
@@ -20,9 +20,14 @@ position = Vector2(-7.1525556e-06, -7.1525556e-06)
 scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("RectangleShape2D_0bojm")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1515731110]
-modulate = Color(0.28767228, 0.7568144, 0.36547545, 1)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("1_jea0t")
+[node name="DashSprite" type="Sprite2D" parent="." unique_id=1296642579]
+visible = false
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("3_jc22j")
+
+[node name="DoubleJumpSprite" type="Sprite2D" parent="." unique_id=436724650]
+visible = false
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_lagu1")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

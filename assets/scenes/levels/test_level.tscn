@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bekxwfupnbgax"]
 
-[ext_resource type="Texture2D" uid="uid://bbe8x504labxt" path="res://assets/sprites/backgrounds/background_grass.png" id="1_00oio"]
+[ext_resource type="Texture2D" uid="uid://bbe8x504labxt" path="res://assets/sprites/backgrounds/background1.png" id="1_00oio"]
 [ext_resource type="Texture2D" uid="uid://pddojorqhcqn" path="res://assets/sprites/tilesets/tlieset.png" id="2_nll7m"]
 [ext_resource type="PackedScene" uid="uid://4jlh8qwf4lpn" path="res://assets/scenes/ability.tscn" id="3_lutq8"]
 [ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="4_280x0"]
@@ -142,7 +142,6 @@ tile_set = SubResource("TileSet_0bojm")
 
 [node name="Dash" parent="." unique_id=1023075944 instance=ExtResource("3_lutq8")]
 position = Vector2(-128, -16)
-ability = 0
 
 [node name="DoubleJump" parent="." unique_id=2093988389 instance=ExtResource("3_lutq8")]
 position = Vector2(393, -36)

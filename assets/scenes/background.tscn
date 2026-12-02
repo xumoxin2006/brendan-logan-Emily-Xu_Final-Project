@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://b4m547hnpk03r"]
 
-[ext_resource type="Texture2D" uid="uid://bbe8x504labxt" path="res://assets/sprites/backgrounds/background_grass.png" id="1_wfag3"]
+[ext_resource type="Texture2D" uid="uid://bbe8x504labxt" path="res://assets/sprites/backgrounds/background1.png" id="1_wfag3"]
+[ext_resource type="Script" uid="uid://cdtp5okbku766" path="res://assets/scripts/background.gd" id="1_wi2cc"]
 
 [node name="Background" type="Node2D" unique_id=950343182]
+script = ExtResource("1_wi2cc")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1411449756]
 

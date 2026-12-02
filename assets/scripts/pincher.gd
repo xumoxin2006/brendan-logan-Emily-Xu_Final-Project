@@ -5,6 +5,8 @@ class_name Pincher;
 @export var jump_height: float = -220;
 @export var knockback: Vector2 = Vector2(200, 200);
 
+@onready var sprite = $AnimatedSprite2D;
+
 var chasing: bool = false;
 
 var player: Player;
@@ -16,6 +18,14 @@ func movement(dt: float):
 	if (chasing):
 		var dir = global_position.direction_to(player.global_position);
 		var dist = global_position.distance_to(player.global_position);
+		
+		if (abs(dir.x) > 0):
+			sprite.play("walk");
+			
+			if (dir.x < 0):
+				sprite.flip_h = true;
+			else:
+				sprite.flip_h = false;
 		
 		if (dist > .1):
 			velocity.x = dir.x*speed;

@@ -27,3 +27,8 @@ next_x = -1
 [node name="LevelExit2" parent="." unique_id=1299439504 instance=ExtResource("3_nosax")]
 position = Vector2(458, 39)
 next_x = 1
+
+[node name="LevelExit3" parent="." unique_id=920433936 instance=ExtResource("3_nosax")]
+position = Vector2(-10, -74)
+next_x = -1
+next_y = 1

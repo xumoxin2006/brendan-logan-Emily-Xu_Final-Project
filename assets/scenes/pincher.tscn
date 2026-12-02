@@ -2,16 +2,53 @@
 
 [ext_resource type="Script" uid="uid://cfhwapg437wbf" path="res://assets/scripts/pincher.gd" id="1_468nt"]
 [ext_resource type="Texture2D" uid="uid://crdkp2h2k2uh5" path="res://icon.svg" id="1_dvmh0"]
+[ext_resource type="Texture2D" uid="uid://b82hckmebl4u8" path="res://assets/sprites/beetle_walk.png" id="3_7fpmf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7qdr5"]
+atlas = ExtResource("3_7fpmf")
+region = Rect2(0, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_isws2"]
+atlas = ExtResource("3_7fpmf")
+region = Rect2(80, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wo2ar"]
+atlas = ExtResource("3_7fpmf")
+region = Rect2(160, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hio7d"]
+atlas = ExtResource("3_7fpmf")
+region = Rect2(240, 0, 80, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0bojm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7qdr5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_isws2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wo2ar")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hio7d")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0bojm"]
-size = Vector2(24, 12)
+size = Vector2(35, 4)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0bojm"]
-radius = 83.0
-height = 246.0
+radius = 56.0
+height = 180.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1m2t7"]
-size = Vector2(24, 12)
+size = Vector2(36, 20)
 
 [node name="Pincher" type="CharacterBody2D" unique_id=1144984477]
 collision_layer = 2
@@ -19,12 +56,20 @@ collision_mask = 3
 script = ExtResource("1_468nt")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1198611951]
+visible = false
 modulate = Color(0.44382212, 0.2229257, 0.16029382, 1)
 position = Vector2(-4.7683716e-07, 0)
 scale = Vector2(0.2, 0.1)
 texture = ExtResource("1_dvmh0")
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=959600174]
+position = Vector2(6.5, -7.0000005)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_0bojm")
+animation = &"walk"
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=48657232]
+position = Vector2(5.5, 6)
 shape = SubResource("RectangleShape2D_0bojm")
 
 [node name="Detection" type="Area2D" parent="." unique_id=2055375952]
@@ -32,7 +77,7 @@ collision_layer = 0
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detection" unique_id=770208078]
-position = Vector2(0, 1)
+position = Vector2(0, -3)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_0bojm")
 
@@ -41,6 +86,7 @@ collision_layer = 0
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1423835112]
+position = Vector2(6, -4)
 shape = SubResource("RectangleShape2D_1m2t7")
 
 [connection signal="body_entered" from="Detection" to="." method="_on_detection_body_entered"]

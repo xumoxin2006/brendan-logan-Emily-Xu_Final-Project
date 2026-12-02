@@ -4,4 +4,4 @@
 
 [node name="Main" type="Node2D" unique_id=327372922]
 
-[node name="Level1" parent="." unique_id=583677600 instance=ExtResource("1_mr7gh")]
+[node name="TheStart" parent="." unique_id=583677600 instance=ExtResource("1_mr7gh")]
