@@ -31,19 +31,32 @@ var cur_decel: float = deceleration;
 func _ready() -> void:
 	add_to_group("player");
 
+	
+# Handle both single-point and multi-point damage.
+# Update the health UI and prevent damage during invincibility.
 func hurt(damage: int = 1):
-	hp-=damage;
-	sprite.modulate = Color.CRIMSON;
-	
-	if (hp == 2):
-		$Control/HP3.hide();
-	elif (hp == 1):
-		$Control/HP2.hide();
-	elif (hp == 0):
-		get_tree().change_scene_to_file("res://assets/scenes/ui/death_screen.tscn");
-	
-	iframes = true;
-	iframe_timer.start();
+	if iframes or hp <= 0 or damage <= 0:
+		return
+
+	hp = maxi(hp - damage, 0)
+	sprite.modulate = Color.CRIMSON
+
+	# Update each heart independently to support multiple damage values.
+	if hp <= 2:
+		$Control/HP3.hide()
+
+	if hp <= 1:
+		$Control/HP2.hide()
+
+	if hp <= 0:
+		$Control/HP1.hide()
+		iframes = true
+		get_tree().change_scene_to_file("res://assets/scenes/ui/death_screen.tscn")
+		return
+
+	iframes = true
+	iframe_timer.start()
+
 
 func platformer_movement(dt: float) -> void:
 	if not is_on_floor():
