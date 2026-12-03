@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dhu7e7qfhivv7"]
+
+[ext_resource type="Texture2D" uid="uid://b05youkj2qj3d" path="res://assets/sprites/backgrounds/main_menu_background.png" id="1_or24b"]
+[ext_resource type="FontFile" uid="uid://g1o1s1775fje" path="res://assets/fonts/pirkkala.ttf" id="1_qcgr3"]
+[ext_resource type="Texture2D" uid="uid://bkk1n6rmxaxdf" path="res://assets/sprites/ui/button_bg.png" id="3_or24b"]
+[ext_resource type="Texture2D" uid="uid://cb7wl4stq8q4n" path="res://assets/sprites/ui/button_bg_hover.png" id="4_75pbp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4lhqn"]
+texture = ExtResource("1_or24b")
+
+[node name="MainMenu" type="Control" unique_id=582749475]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="Panel" parent="." unique_id=1607149517]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 651.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_4lhqn")
+
+[node name="TitleText" type="RichTextLabel" parent="." unique_id=990661271]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -243.5
+offset_top = 200.0
+offset_right = 289.5
+offset_bottom = 344.0
+grow_horizontal = 2
+theme_override_fonts/normal_font = ExtResource("1_qcgr3")
+theme_override_font_sizes/normal_font_size = 140
+bbcode_enabled = true
+text = "[wave]seedrise[/wave]"
+
+[node name="PlayButton" type="TextureButton" parent="." unique_id=1407455192]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 353.0
+offset_top = -280.0
+offset_right = 401.0
+offset_bottom = -240.0
+grow_vertical = 0
+scale = Vector2(4, 4)
+texture_normal = ExtResource("3_or24b")
+texture_hover = ExtResource("4_75pbp")
+
+[node name="PlayText" type="Label" parent="." unique_id=235873348]
+texture_filter = 1
+layout_mode = 0
+offset_left = 393.0
+offset_top = 385.0
+offset_right = 509.0
+offset_bottom = 449.0
+theme_override_fonts/font = ExtResource("1_qcgr3")
+theme_override_font_sizes/font_size = 64
+text = "play"
+
+[node name="QuitButton" type="TextureButton" parent="." unique_id=1207160451]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 613.0
+offset_top = -280.0
+offset_right = 661.0
+offset_bottom = -240.0
+grow_vertical = 0
+scale = Vector2(4, 4)
+texture_normal = ExtResource("3_or24b")
+texture_hover = ExtResource("4_75pbp")
+
+[node name="QuitText" type="Label" parent="." unique_id=1732865576]
+texture_filter = 1
+layout_mode = 0
+offset_left = 653.0
+offset_top = 385.0
+offset_right = 769.0
+offset_bottom = 516.0
+theme_override_fonts/font = ExtResource("1_qcgr3")
+theme_override_font_sizes/font_size = 64
+text = "quit
+"
