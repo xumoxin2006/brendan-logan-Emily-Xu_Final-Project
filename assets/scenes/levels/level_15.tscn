@@ -27,10 +27,10 @@ position = Vector2(-90, 38)
 next_x = -1
 
 [node name="Pincher" parent="." unique_id=1144984477 instance=ExtResource("5_xi8ja")]
-position = Vector2(159, 42)
+position = Vector2(159, 38)
 
 [node name="Pincher2" parent="." unique_id=1566334620 instance=ExtResource("5_xi8ja")]
-position = Vector2(240, 73)
+position = Vector2(234, 69)
 
 [node name="Pincher3" parent="." unique_id=331425599 instance=ExtResource("5_xi8ja")]
 position = Vector2(504, 41)

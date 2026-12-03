@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/background.tscn" id="1_2x3fy"]
 [ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="1_miecg"]
 [ext_resource type="TileSet" uid="uid://bujft55lvbrwt" path="res://assets/resources/tileset.tres" id="2_2x3fy"]
+[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/tutorial_text.tscn" id="4_jppg3"]
 [ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="4_v8su6"]
 
 [node name="TheStart" type="Node2D" unique_id=583677600]
@@ -18,9 +19,17 @@ texture_filter = 1
 tile_map_data = PackedByteArray("AAARAAIAAQAMAAwAAAAWAAEAAQAOAAwAAAAFAAMAAQAMAAwAAAA=")
 tile_set = ExtResource("2_2x3fy")
 
+[node name="TutorialText" parent="." unique_id=1777881687 instance=ExtResource("4_jppg3")]
+position = Vector2(-35, 23)
+
+[node name="Label" parent="TutorialText" index="0" unique_id=2138316417]
+text = "use w,a,s,d to move"
+
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("1_miecg")]
 position = Vector2(17, -156)
 
 [node name="LevelExit" parent="." unique_id=1132691092 instance=ExtResource("4_v8su6")]
 position = Vector2(396, 22)
 next_x = 1
+
+[editable path="TutorialText"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bjvknm84iqm6g"]
+
+[ext_resource type="Script" uid="uid://7w2jkjlfvs2r" path="res://assets/scripts/tutorial_text.gd" id="1_fcfoc"]
+[ext_resource type="FontFile" uid="uid://g1o1s1775fje" path="res://assets/fonts/pirkkala.ttf" id="1_u1epk"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u1epk"]
+radius = 41.0
+height = 168.0
+
+[node name="TutorialText" type="Node2D" unique_id=1777881687]
+script = ExtResource("1_fcfoc")
+
+[node name="Label" type="Label" parent="." unique_id=2138316417]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("1_u1epk")
+theme_override_font_sizes/font_size = 12
+
+[node name="Detection" type="Area2D" parent="." unique_id=1329077842]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detection" unique_id=1779880850]
+position = Vector2(53, 7)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_u1epk")
+
+[connection signal="body_entered" from="Detection" to="." method="_on_detection_body_entered"]
+[connection signal="body_exited" from="Detection" to="." method="_on_detection_body_exited"]
