@@ -17,6 +17,8 @@ class_name Player;
 @onready var dash_length = $DashLength;
 @onready var iframe_timer = $IFramesDuration;
 
+@onready var footstep_sfx: AudioStreamPlayer = $FootstepSFX
+
 var flip_h: bool = false;
 
 var coyote_time_active: bool = false;
@@ -147,6 +149,7 @@ func _physics_process(delta: float) -> void:
 		platformer_movement(delta);
 		
 	move_and_slide();
+	update_footsteps()
 
 func _on_coyote_time_timeout() -> void:
 	coyote_time_active = false;
@@ -166,3 +169,25 @@ func debug_show_coyote_time():
 		sprite.modulate = Color.AQUAMARINE;
 	else:
 		sprite.modulate = Color.WHITE;
+		
+		
+
+# Loop the footstep sound while the player is walking.
+# Stop playback when idle, airborne, dashing, or climbing.
+func update_footsteps() -> void:
+	var is_walking: bool = (
+		is_on_floor()
+		and absf(get_real_velocity().x) > 2.0
+		and sprite.animation == "walk"
+		and not dashing
+		and not climbing
+		and hp > 0
+	)
+
+	if is_walking:
+		if footstep_sfx.stream_paused:
+			footstep_sfx.stream_paused = false
+		elif not footstep_sfx.playing:
+			footstep_sfx.play()
+	elif footstep_sfx.playing and not footstep_sfx.stream_paused:
+		footstep_sfx.stream_paused = true

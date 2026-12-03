@@ -192,6 +192,10 @@ texture = ExtResource("1_ajilm")
 18:3/0 = 0
 18:4/0 = 0
 18:5/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+13:9/0 = 0
+12:9/0 = 0
 
 [resource]
 resource_name = "Tileset"

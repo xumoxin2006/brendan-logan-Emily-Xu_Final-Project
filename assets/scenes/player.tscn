@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://y76a6wdbfxky" path="res://assets/sprites/player/player_idle.png" id="2_4wcc8"]
 [ext_resource type="Texture2D" uid="uid://2ueeesmyd7b3" path="res://assets/sprites/player/player_jump.png" id="3_8sknh"]
 [ext_resource type="Texture2D" uid="uid://s3bc2mhx7bvu" path="res://assets/sprites/player/player_walk.png" id="3_14505"]
+[ext_resource type="AudioStream" uid="uid://btgtnax3efrje" path="res://assets/audio/sfx/footstep_grass.mp3" id="5_0hrit"]
 [ext_resource type="Texture2D" uid="uid://bm3poirp516l" path="res://assets/sprites/hp.png" id="5_8sknh"]
 [ext_resource type="Texture2D" uid="uid://c7pkro21c7xch" path="res://assets/sprites/hp_empty.png" id="6_0gfpk"]
 
@@ -179,6 +180,11 @@ one_shot = true
 [node name="IFramesDuration" type="Timer" parent="." unique_id=1937262280]
 wait_time = 0.7
 one_shot = true
+
+[node name="FootstepSFX" type="AudioStreamPlayer" parent="." unique_id=280720227]
+stream = ExtResource("5_0hrit")
+volume_db = 5.0
+parameters/looping = true
 
 [node name="Control" type="Control" parent="." unique_id=1311144188]
 z_index = 1000
