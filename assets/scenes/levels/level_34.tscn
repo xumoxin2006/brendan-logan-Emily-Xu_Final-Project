@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://hlkfbrv604r"]
+
+[ext_resource type="FontFile" uid="uid://g1o1s1775fje" path="res://assets/fonts/pirkkala.ttf" id="1_sn6t4"]
+
+[node name="End" type="Node2D" unique_id=2087566617]
+
+[node name="Label" type="Label" parent="." unique_id=1854083977]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -8.0
+offset_right = 60.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_sn6t4")
+theme_override_font_sizes/font_size = 128
+text = "end of play test"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=450295901]
+position = Vector2(0, -8)
