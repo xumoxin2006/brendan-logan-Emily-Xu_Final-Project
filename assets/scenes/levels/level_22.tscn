@@ -5,9 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://bp3rycegrrs1r" path="res://assets/scenes/climbable.tscn" id="3_1xm3w"]
 [ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="3_lhngp"]
 [ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="4_1xm3w"]
-[ext_resource type="PackedScene" uid="uid://bt1e7bj3jmkx6" path="res://assets/scenes/flying_pincher.tscn" id="7_1xm3w"]
+[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/tutorial_text.tscn" id="5_1xm3w"]
 [ext_resource type="PackedScene" uid="uid://dt62wcoqxsp3y" path="res://assets/scenes/locked_door.tscn" id="7_v7fqo"]
-[ext_resource type="PackedScene" uid="uid://b0l18y2vfrwyl" path="res://assets/scenes/key.tscn" id="8_rmp3v"]
 
 [node name="LockHall" type="Node2D" unique_id=1557774601]
 
@@ -26,18 +25,32 @@ position = Vector2(-202, -238.99998)
 scale = Vector2(2, 25)
 
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("4_1xm3w")]
-position = Vector2(-26, 207)
+position = Vector2(-15, 20)
+
+[node name="ClimbText" parent="." unique_id=1777881687 instance=ExtResource("5_1xm3w")]
+position = Vector2(-244, -36)
+
+[node name="Label" parent="ClimbText" index="0" unique_id=2138316417]
+offset_left = -60.0
+offset_top = 1.0
+offset_right = 34.0
+offset_bottom = 24.0
+text = "climb with w,a,s,d"
+
+[node name="CollisionShape2D" parent="ClimbText/Detection" parent_id_path=PackedInt32Array(1777881687, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(51, -10)
+scale = Vector2(1, 0.5)
+
+[node name="LockedDoor" parent="." unique_id=250973832 instance=ExtResource("7_v7fqo")]
+position = Vector2(-402, 3)
 
 [node name="LevelExit" parent="." unique_id=1132691092 instance=ExtResource("3_lhngp")]
 position = Vector2(26, 22)
 next_x = 1
 next_y = -1
 
-[node name="FlyingPincher" parent="." unique_id=1144984477 instance=ExtResource("7_1xm3w")]
-position = Vector2(-321, -88)
+[node name="LevelExit2" parent="." unique_id=1071410049 instance=ExtResource("3_lhngp")]
+position = Vector2(58, -138)
+next_x = 1
 
-[node name="LockedDoor" parent="." unique_id=250973832 instance=ExtResource("7_v7fqo")]
-position = Vector2(-402, 3)
-
-[node name="key" parent="." unique_id=1035650625 instance=ExtResource("8_rmp3v")]
-position = Vector2(-65, -145)
+[editable path="ClimbText"]
