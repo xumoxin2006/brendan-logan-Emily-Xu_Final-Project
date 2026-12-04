@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/background.tscn" id="1_e0or5"]
 [ext_resource type="TileSet" uid="uid://bujft55lvbrwt" path="res://assets/resources/tileset.tres" id="2_tknqe"]
+[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/tutorial_text.tscn" id="3_5a8of"]
 [ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="3_tknqe"]
 [ext_resource type="PackedScene" uid="uid://clq407810rs7k" path="res://assets/scenes/pincher.tscn" id="4_ckib2"]
 [ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="4_msu6e"]
@@ -23,6 +24,19 @@ texture_filter = 1
 tile_map_data = PackedByteArray("AAADAAEAAQAKAAwAAAAKAAMAAQAMAAwAAAAVAAIAAQAOAAwAAAAfAAIAAQAMAAwAAAAOAP7/AQAMAAwAAAA=")
 tile_set = ExtResource("2_tknqe")
 
+[node name="EnemyText" parent="." unique_id=1777881687 instance=ExtResource("3_5a8of")]
+position = Vector2(100, 28)
+
+[node name="Label" parent="EnemyText" index="0" unique_id=2138316417]
+offset_left = 12.0
+offset_top = -1.0
+offset_right = 99.0
+text = "avoid enemies"
+
+[node name="CollisionShape2D" parent="EnemyText/Detection" parent_id_path=PackedInt32Array(1777881687, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(55, 11)
+scale = Vector2(1, 0.5)
+
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("4_msu6e")]
 position = Vector2(-168, 324)
 
@@ -38,3 +52,4 @@ position = Vector2(554, 40)
 next_x = 1
 
 [editable path="Background"]
+[editable path="EnemyText"]

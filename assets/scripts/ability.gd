@@ -17,9 +17,15 @@ var hover_pos: float = 0;
 
 func set_sprite() -> void:
 	if (ability == Ability.Dash):
-		dash_sprite.show();
+		if (Globals.unlocked_dash):
+			queue_free();
+		else:
+			dash_sprite.show();
 	elif (ability == Ability.DoubleJump):
-		dbl_jump_sprite.show();
+		if (Globals.max_jumps > 1):
+			queue_free();
+		else:
+			dbl_jump_sprite.show();
 
 func _ready() -> void:
 	hover_pos = position.y;

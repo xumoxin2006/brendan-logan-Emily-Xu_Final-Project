@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="4_3orcu"]
 [ext_resource type="PackedScene" uid="uid://clq407810rs7k" path="res://assets/scenes/pincher.tscn" id="5_xi8ja"]
 [ext_resource type="PackedScene" uid="uid://4jlh8qwf4lpn" path="res://assets/scenes/ability.tscn" id="6_sks3h"]
+[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/tutorial_text.tscn" id="7_d36mf"]
 
 [node name="DashRoom" type="Node2D" unique_id=1439081638]
 
@@ -20,7 +21,7 @@ tile_map_data = PackedByteArray("AAAFAAQAAQAMAAwAAAAIAAIAAQAMAAwAAAAnAAcAAQAMAAw
 tile_set = ExtResource("2_fdec0")
 
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("3_3orcu")]
-position = Vector2(-194, 358)
+position = Vector2(49, 28)
 
 [node name="LevelExit" parent="." unique_id=1132691092 instance=ExtResource("4_3orcu")]
 position = Vector2(-90, 38)
@@ -37,3 +38,20 @@ position = Vector2(504, 41)
 
 [node name="Ability" parent="." unique_id=1023075944 instance=ExtResource("6_sks3h")]
 position = Vector2(752, 11)
+
+[node name="DashText" parent="." unique_id=1777881687 instance=ExtResource("7_d36mf")]
+position = Vector2(752, 11)
+condition = 1
+
+[node name="Label" parent="DashText" index="0" unique_id=2138316417]
+offset_left = -28.0
+offset_top = -15.0
+offset_right = 33.0
+offset_bottom = 8.0
+text = "dash with e"
+
+[node name="CollisionShape2D" parent="DashText/Detection" parent_id_path=PackedInt32Array(1777881687, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(1, -10)
+scale = Vector2(1, 0.5)
+
+[editable path="DashText"]

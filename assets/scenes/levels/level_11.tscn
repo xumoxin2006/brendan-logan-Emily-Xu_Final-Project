@@ -19,11 +19,28 @@ texture_filter = 1
 tile_map_data = PackedByteArray("AAARAAIAAQAMAAwAAAAWAAEAAQAOAAwAAAAFAAMAAQAMAAwAAAA=")
 tile_set = ExtResource("2_2x3fy")
 
-[node name="TutorialText" parent="." unique_id=1777881687 instance=ExtResource("4_jppg3")]
-position = Vector2(-35, 23)
+[node name="MovementText" parent="." unique_id=1777881687 instance=ExtResource("4_jppg3")]
+position = Vector2(-23, 23)
 
-[node name="Label" parent="TutorialText" index="0" unique_id=2138316417]
-text = "use w,a,s,d to move"
+[node name="Label" parent="MovementText" index="0" unique_id=2138316417]
+offset_top = -9.0
+offset_right = 85.0
+offset_bottom = 14.0
+text = "move with a & d"
+
+[node name="CollisionShape2D" parent="MovementText/Detection" parent_id_path=PackedInt32Array(1777881687, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(45, -1)
+scale = Vector2(1, 0.7)
+
+[node name="JumpText" parent="." unique_id=763079115 instance=ExtResource("4_jppg3")]
+position = Vector2(102, 46)
+
+[node name="Label" parent="JumpText" index="0" unique_id=2138316417]
+text = "jump with space"
+
+[node name="CollisionShape2D" parent="JumpText/Detection" parent_id_path=PackedInt32Array(763079115, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(45.999992, 7)
+scale = Vector2(1, 0.7)
 
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("1_miecg")]
 position = Vector2(17, -156)
@@ -32,4 +49,5 @@ position = Vector2(17, -156)
 position = Vector2(396, 22)
 next_x = 1
 
-[editable path="TutorialText"]
+[editable path="MovementText"]
+[editable path="JumpText"]
