@@ -26,5 +26,9 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 			Globals.level = (Globals.level+(10*next_y)+next_x);
 			Globals.delta_level_x = next_x;
 			Globals.delta_level_y = next_y;
+			
+			# Play the sound when moving to another level.
+			if next_x != 0 or next_y != 0:
+				MusicManager.play_level_transition()
 		
 		get_tree().change_scene_to_file(Globals.get_level());
