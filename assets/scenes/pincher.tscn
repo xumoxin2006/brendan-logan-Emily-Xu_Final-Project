@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cfhwapg437wbf" path="res://assets/scripts/pincher.gd" id="1_468nt"]
 [ext_resource type="Texture2D" uid="uid://crdkp2h2k2uh5" path="res://icon.svg" id="1_dvmh0"]
-[ext_resource type="Texture2D" uid="uid://b82hckmebl4u8" path="res://assets/sprites/beetle_walk.png" id="3_7fpmf"]
+[ext_resource type="Texture2D" uid="uid://b82hckmebl4u8" path="res://assets/sprites/enemies/beetle_walk.png" id="3_7fpmf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7qdr5"]
 atlas = ExtResource("3_7fpmf")

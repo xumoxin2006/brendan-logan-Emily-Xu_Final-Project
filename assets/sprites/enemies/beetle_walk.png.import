@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://r5cojmy4txn3"
-path="res://.godot/imported/Enemy_Animation.png-3eccbf1c70f8b730290befbdb17f6702.ctex"
+uid="uid://b82hckmebl4u8"
+path="res://.godot/imported/beetle_walk.png-96c8c89fb0d46fd4951aa4331bfd05b5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/enemies/Enemy_Animation.png"
-dest_files=["res://.godot/imported/Enemy_Animation.png-3eccbf1c70f8b730290befbdb17f6702.ctex"]
+source_file="res://assets/sprites/enemies/beetle_walk.png"
+dest_files=["res://.godot/imported/beetle_walk.png-96c8c89fb0d46fd4951aa4331bfd05b5.ctex"]
 
 [params]
 

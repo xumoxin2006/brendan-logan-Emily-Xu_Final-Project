@@ -37,6 +37,21 @@ text = "avoid enemies"
 position = Vector2(55, 11)
 scale = Vector2(1, 0.5)
 
+[node name="EnemySubtext" parent="." unique_id=178783346 instance=ExtResource("3_5a8of")]
+position = Vector2(100, 28)
+
+[node name="Label" parent="EnemySubtext" index="0" unique_id=2138316417]
+offset_left = 28.0
+offset_top = 10.0
+offset_right = 103.0
+offset_bottom = 24.0
+theme_override_font_sizes/font_size = 8
+text = "(if possible)"
+
+[node name="CollisionShape2D" parent="EnemySubtext/Detection" parent_id_path=PackedInt32Array(178783346, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(55, 11)
+scale = Vector2(1, 0.5)
+
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("4_msu6e")]
 position = Vector2(-168, 324)
 
@@ -53,3 +68,4 @@ next_x = 1
 
 [editable path="Background"]
 [editable path="EnemyText"]
+[editable path="EnemySubtext"]

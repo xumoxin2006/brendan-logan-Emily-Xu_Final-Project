@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dt62wcoqxsp3y"]
 
 [ext_resource type="Script" uid="uid://b8rot8qk4nuth" path="res://assets/scripts/locked_door.gd" id="1_4d1j2"]
-[ext_resource type="Texture2D" uid="uid://crdkp2h2k2uh5" path="res://icon.svg" id="2_vj1b0"]
+[ext_resource type="Texture2D" uid="uid://bhdvq4qumnht" path="res://assets/sprites/door.png" id="2_vj1b0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vj1b0"]
 animations = [{
@@ -23,7 +23,6 @@ size = Vector2(75, 117)
 script = ExtResource("1_4d1j2")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2079415413]
-scale = Vector2(0.31194195, 0.8883769)
 sprite_frames = SubResource("SpriteFrames_vj1b0")
 animation = &"closed"
 
