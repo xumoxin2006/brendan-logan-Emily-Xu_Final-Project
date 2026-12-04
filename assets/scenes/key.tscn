@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b0l18y2vfrwyl"]
 
 [ext_resource type="Script" uid="uid://dqrd7qfku8vvb" path="res://assets/scripts/key.gd" id="1_eqs4p"]
-[ext_resource type="Texture2D" uid="uid://crdkp2h2k2uh5" path="res://icon.svg" id="1_nd7hg"]
+[ext_resource type="Texture2D" uid="uid://h7j7knt2pahn" path="res://assets/sprites/key.png" id="2_eqs4p"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_v3ev6"]
 radius = 8.0
@@ -11,10 +11,9 @@ modulate = Color(0.9607843, 0.84313726, 0.43137255, 1)
 collision_mask = 4
 script = ExtResource("1_eqs4p")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1117835101]
-scale = Vector2(0.037533984, 0.03798689)
-texture = ExtResource("1_nd7hg")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1495885320]
 scale = Vector2(0.5177847, 0.49947488)
 shape = SubResource("CircleShape2D_v3ev6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=961923611]
+texture = ExtResource("2_eqs4p")
