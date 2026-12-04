@@ -8,6 +8,8 @@ extends Control
 
 # Connect the button signals and enable keyboard navigation.
 func _ready() -> void:
+	MusicManager.stop_gameplay()
+	
 	if not play_button.pressed.is_connected(_on_play_button_pressed):
 		play_button.pressed.connect(_on_play_button_pressed)
 

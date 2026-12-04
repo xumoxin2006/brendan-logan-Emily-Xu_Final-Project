@@ -157,7 +157,7 @@ position = Vector2(100, 1)
 scale = Vector2(1, 4.2)
 
 [node name="FlyingPincher" parent="." unique_id=1144984477 instance=ExtResource("6_nll7m")]
-position = Vector2(368, -117)
+position = Vector2(-133, -104)
 
 [node name="Area2D" parent="." unique_id=1035650625 instance=ExtResource("8_detin")]
 position = Vector2(-74, 6)

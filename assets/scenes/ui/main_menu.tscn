@@ -6,9 +6,61 @@
 [ext_resource type="Texture2D" uid="uid://bkk1n6rmxaxdf" path="res://assets/sprites/ui/button_bg.png" id="3_or24b"]
 [ext_resource type="Texture2D" uid="uid://cb7wl4stq8q4n" path="res://assets/sprites/ui/button_bg_hover.png" id="4_75pbp"]
 [ext_resource type="AudioStream" uid="uid://dyda4xc3p6jrs" path="res://assets/audio/BGM/main_menu_bgm.mp3" id="6_j5jn4"]
+[ext_resource type="Texture2D" uid="uid://y76a6wdbfxky" path="res://assets/sprites/player/player_idle.png" id="7_7dfjg"]
+[ext_resource type="PackedScene" uid="uid://cjjpxv0sr7t2f" path="res://assets/scenes/ambient_dust.tscn" id="8_57pax"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4lhqn"]
 texture = ExtResource("1_or24b")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_57pax"]
+atlas = ExtResource("7_7dfjg")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxvjd"]
+atlas = ExtResource("7_7dfjg")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3so3s"]
+atlas = ExtResource("7_7dfjg")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mexep"]
+atlas = ExtResource("7_7dfjg")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bfm0q"]
+atlas = ExtResource("7_7dfjg")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3p0p"]
+atlas = ExtResource("7_7dfjg")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g24oa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_57pax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxvjd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3so3s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mexep")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bfm0q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3p0p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="MainMenu" type="Control" unique_id=582749475]
 layout_mode = 3
@@ -26,6 +78,10 @@ offset_right = 1152.0
 offset_bottom = 651.0
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_4lhqn")
+
+[node name="AmbientDust" parent="." unique_id=1112015763 instance=ExtResource("8_57pax")]
+position = Vector2(573, 328)
+emitting = true
 
 [node name="TitleText" type="RichTextLabel" parent="." unique_id=990661271]
 layout_mode = 1
@@ -99,3 +155,10 @@ stream = ExtResource("6_j5jn4")
 volume_db = 3.0
 autoplay = true
 parameters/looping = true
+
+[node name="Idle" type="AnimatedSprite2D" parent="." unique_id=513664301]
+position = Vector2(267, 485)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_g24oa")
+autoplay = "default"
+frame_progress = 0.07772728

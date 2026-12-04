@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://bnso3npopqr3n" path="res://assets/sprites/backgrounds/background2.png" id="1_33cvh"]
 [ext_resource type="Script" uid="uid://e4gvuryogqqi" path="res://assets/scripts/death_screen.gd" id="1_rhjok"]
 [ext_resource type="FontFile" uid="uid://g1o1s1775fje" path="res://assets/fonts/pirkkala.ttf" id="2_l5c4b"]
+[ext_resource type="AudioStream" uid="uid://cyr3udfqquxs7" path="res://assets/audio/sfx/player_death.mp3" id="4_cqwy1"]
+[ext_resource type="AudioStream" uid="uid://cquq8jf3fq5p2" path="res://assets/audio/BGM/death_screen_bgm.mp3" id="5_4wmd6"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5mwl8"]
 texture = ExtResource("1_33cvh")
@@ -64,3 +66,12 @@ grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_l5c4b")
 theme_override_font_sizes/font_size = 32
 text = "press space to retry"
+
+[node name="DeathSFX" type="AudioStreamPlayer" parent="." unique_id=772275134]
+stream = ExtResource("4_cqwy1")
+volume_db = -5.0
+
+[node name="DeathBGM" type="AudioStreamPlayer" parent="." unique_id=431632097]
+stream = ExtResource("5_4wmd6")
+volume_db = -3.0
+parameters/looping = true

@@ -22,6 +22,7 @@ extends CharacterBody2D
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var detection: Area2D = $Detection
 @onready var hitbox: Area2D = $Hitbox
+@onready var attack_sfx: AudioStreamPlayer2D = $AttackSFX
 
 # Finite State Machine (FSM).
 enum State {
@@ -215,6 +216,7 @@ func start_attack() -> void:
 	sprite.speed_scale = 1.8
 
 	check_attack_hits()
+	attack_sfx.play()
 
 
 # End the dive and restore the normal flying animation.

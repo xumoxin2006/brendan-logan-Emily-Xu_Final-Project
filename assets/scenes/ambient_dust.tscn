@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cjjpxv0sr7t2f"]
+
+[sub_resource type="Gradient" id="Gradient_n2was"]
+offsets = PackedFloat32Array(0, 0.36875, 0.725, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.8, 1, 1, 1, 0.8, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_awpj2"]
+gradient = SubResource("Gradient_n2was")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n2was"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(576, 325, 1)
+spread = 60.0
+initial_velocity_min = -1.0
+initial_velocity_max = -1.0
+gravity = Vector3(0, 0, 0)
+scale_min = 2.0
+scale_max = 4.0
+color = Color(1, 0.972549, 0.8627451, 1)
+color_ramp = SubResource("GradientTexture1D_awpj2")
+
+[node name="AmbientDust" type="GPUParticles2D" unique_id=1112015763]
+emitting = false
+amount = 40
+lifetime = 8.0
+preprocess = 8.0
+randomness = 0.5
+visibility_rect = Rect2(-720, -470, 1440, 940)
+process_material = SubResource("ParticleProcessMaterial_n2was")

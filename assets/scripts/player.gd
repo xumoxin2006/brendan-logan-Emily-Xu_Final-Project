@@ -18,6 +18,8 @@ class_name Player;
 @onready var iframe_timer = $IFramesDuration;
 
 @onready var footstep_sfx: AudioStreamPlayer = $FootstepSFX
+@onready var jump_sfx: AudioStreamPlayer = $JumpSFX
+@onready var hurt_sfx: AudioStreamPlayer = $HurtSFX
 
 var flip_h: bool = false;
 
@@ -32,6 +34,7 @@ var cur_decel: float = deceleration;
 
 func _ready() -> void:
 	add_to_group("player");
+	MusicManager.play_gameplay()
 
 	
 # Handle both single-point and multi-point damage.
@@ -42,6 +45,9 @@ func hurt(damage: int = 1):
 
 	hp = maxi(hp - damage, 0)
 	sprite.modulate = Color.CRIMSON
+	
+	# Play the sound when the player takes damage.
+	hurt_sfx.play()
 
 	# Update each heart independently to support multiple damage values.
 	if hp <= 2:
@@ -81,6 +87,9 @@ func platformer_movement(dt: float) -> void:
 		coyote_time_active = false;
 		coyote_time.stop();
 		jumps+=1;
+		
+		 # Play the jump sound on a successful jump.
+		jump_sfx.play()
 
 	if (not dashing and Input.is_action_pressed("Right")):
 		velocity.x = lerp(velocity.x, speed, acceleration);
