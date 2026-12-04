@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://du62a0mt2kfrq" path="res://assets/scripts/flying_pincher.gd" id="1_0jmcd"]
 [ext_resource type="Texture2D" uid="uid://r5cojmy4txn3" path="res://assets/sprites/enemies/Enemy_Animation.png" id="2_kpovp"]
+[ext_resource type="AudioStream" uid="uid://b8ttxjwpu47wc" path="res://assets/audio/sfx/beetle_flying.mp3" id="3_ofjh4"]
+[ext_resource type="AudioStream" uid="uid://cn2bk5iybo5j6" path="res://assets/audio/sfx/beetle_attack.mp3" id="4_xcajs"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ofjh4"]
 atlas = ExtResource("2_kpovp")
@@ -83,6 +85,16 @@ collision_mask = 4
 position = Vector2(20, 21)
 scale = Vector2(1.0694971, 1.2147633)
 shape = SubResource("RectangleShape2D_1m2t7")
+
+[node name="FlyingSFX" type="AudioStreamPlayer2D" parent="." unique_id=595220629]
+stream = ExtResource("3_ofjh4")
+volume_db = 2.0
+autoplay = true
+parameters/looping = true
+
+[node name="AttackSFX" type="AudioStreamPlayer2D" parent="." unique_id=871914464]
+stream = ExtResource("4_xcajs")
+volume_db = 10.0
 
 [connection signal="body_entered" from="Detection" to="." method="_on_detection_body_entered"]
 [connection signal="body_exited" from="Detection" to="." method="_on_detection_body_exited"]

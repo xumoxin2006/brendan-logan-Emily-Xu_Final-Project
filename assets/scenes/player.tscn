@@ -7,6 +7,8 @@
 [ext_resource type="AudioStream" uid="uid://btgtnax3efrje" path="res://assets/audio/sfx/footstep_grass.mp3" id="5_0hrit"]
 [ext_resource type="Texture2D" uid="uid://bm3poirp516l" path="res://assets/sprites/hp.png" id="5_8sknh"]
 [ext_resource type="Texture2D" uid="uid://c7pkro21c7xch" path="res://assets/sprites/hp_empty.png" id="6_0gfpk"]
+[ext_resource type="AudioStream" uid="uid://bg01ihv5lu24j" path="res://assets/audio/sfx/player_jump.mp3" id="8_o5c66"]
+[ext_resource type="AudioStream" uid="uid://cqy1vodwrpsti" path="res://assets/audio/sfx/player_hurt.mp3" id="9_tc801"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cd4ww"]
 atlas = ExtResource("3_8sknh")
@@ -213,6 +215,13 @@ texture = ExtResource("6_0gfpk")
 [node name="HP3" type="Sprite2D" parent="Control" unique_id=244565866]
 position = Vector2(-66, -61)
 texture = ExtResource("5_8sknh")
+
+[node name="JumpSFX" type="AudioStreamPlayer" parent="." unique_id=723234801]
+stream = ExtResource("8_o5c66")
+volume_db = 2.0
+
+[node name="HurtSFX" type="AudioStreamPlayer" parent="." unique_id=1951946354]
+stream = ExtResource("9_tc801")
 
 [connection signal="timeout" from="DashCooldown" to="." method="_on_dash_cooldown_timeout"]
 [connection signal="timeout" from="DashLength" to="." method="_on_dash_length_timeout"]

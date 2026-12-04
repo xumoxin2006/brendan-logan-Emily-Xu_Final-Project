@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c6ejrhygnjkfg"]
+
+[ext_resource type="AudioStream" uid="uid://c5c3a2r02w30s" path="res://assets/audio/BGM/gameplay_bgm.mp3" id="1_tf5ot"]
+[ext_resource type="Script" uid="uid://drsujtmca72rt" path="res://assets/scripts/music_manager.gd" id="2_bjhm4"]
+
+[node name="MusicManager" type="AudioStreamPlayer" unique_id=1611480550]
+stream = ExtResource("1_tf5ot")
+volume_db = -3.0
+parameters/looping = true
+script = ExtResource("2_bjhm4")
