@@ -4,6 +4,7 @@
 [ext_resource type="TileSet" uid="uid://bujft55lvbrwt" path="res://assets/resources/tileset.tres" id="2_j6s6d"]
 [ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="2_v0ema"]
 [ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="3_nosax"]
+[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/tutorial_text.tscn" id="5_nosax"]
 
 [node name="StemBottom" type="Node2D" unique_id=363543496]
 
@@ -22,6 +23,19 @@ texture_filter = 1
 tile_map_data = PackedByteArray("AAABAPv/AQAOAAwAAAAIAAMAAQAMAAwAAAASAAMAAQAMAAwAAAAaAAIAAQAKAAwAAAABAAIAAQAOAAwAAAA=")
 tile_set = ExtResource("2_j6s6d")
 
+[node name="UpText" parent="." unique_id=1777881687 instance=ExtResource("5_nosax")]
+position = Vector2(164, 35)
+
+[node name="Label" parent="UpText" index="0" unique_id=2138316417]
+offset_left = -19.0
+offset_top = 10.0
+offset_right = 127.0
+offset_bottom = 33.0
+text = "maybe this stem leads up..."
+
+[node name="CollisionShape2D" parent="UpText/Detection" parent_id_path=PackedInt32Array(1777881687, 1329077842) index="0" unique_id=1779880850]
+position = Vector2(54, 39)
+
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("2_v0ema")]
 position = Vector2(-187, 199)
 
@@ -37,3 +51,5 @@ next_x = 1
 position = Vector2(-10, -74)
 next_x = -1
 next_y = 1
+
+[editable path="UpText"]

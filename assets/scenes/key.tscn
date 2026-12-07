@@ -7,7 +7,6 @@
 radius = 8.0
 
 [node name="key" type="Area2D" unique_id=1035650625]
-modulate = Color(0.9607843, 0.84313726, 0.43137255, 1)
 collision_mask = 4
 script = ExtResource("1_eqs4p")
 

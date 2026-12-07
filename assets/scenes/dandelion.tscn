@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cyi4g28r8rlyk"]
+
+[ext_resource type="Texture2D" uid="uid://clwq76m44s0mi" path="res://assets/sprites/dandelion.png" id="1_w7rmq"]
+[ext_resource type="Script" uid="uid://dxgyydlgt6kog" path="res://assets/scripts/dandelion.gd" id="2_f0o8k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0bojm"]
+
+[node name="Dandelion" type="Node2D" unique_id=2146177172]
+script = ExtResource("2_f0o8k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1763580230]
+texture = ExtResource("1_w7rmq")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=839878126]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1809924079]
+shape = SubResource("CircleShape2D_0bojm")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -68,7 +68,7 @@ func hurt(damage: int = 1):
 
 func platformer_movement(dt: float) -> void:
 	if not is_on_floor():
-		if (jumps == 0):
+		if (jumps == 0 and not coyote_time_active):
 			sprite.play("fall");
 			jumps = Global.max_jumps;
 		
