@@ -25,7 +25,7 @@ tile_set = ExtResource("2_5vtmx")
 
 [node name="Climbable" parent="." unique_id=875668542 instance=ExtResource("3_1xm3w")]
 position = Vector2(-202, -238.99998)
-scale = Vector2(2, 25)
+scale = Vector2(2, 24)
 
 [node name="Player" parent="." unique_id=1180427411 instance=ExtResource("4_1xm3w")]
 position = Vector2(-15, 20)

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://djblgmonma6ul"]
+
+[ext_resource type="Texture2D" uid="uid://b05youkj2qj3d" path="res://assets/sprites/backgrounds/main_menu_background.png" id="1_54wso"]
+[ext_resource type="Script" uid="uid://w121nqew6dj0" path="res://assets/scripts/end_screen.gd" id="1_bsort"]
+[ext_resource type="FontFile" uid="uid://g1o1s1775fje" path="res://assets/fonts/pirkkala.ttf" id="2_bsort"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qoysf"]
+texture = ExtResource("1_54wso")
+
+[node name="EndScreen" type="Control" unique_id=854293626]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bsort")
+
+[node name="Background" type="Panel" parent="." unique_id=368478085]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -577.0
+offset_top = -325.0
+offset_right = 577.0
+offset_bottom = 323.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_qoysf")
+
+[node name="Died" type="Label" parent="." unique_id=223242094]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -34.5
+offset_top = -11.5
+offset_right = 34.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_bsort")
+theme_override_font_sizes/font_size = 128
+text = "the end"
+
+[node name="Retry" type="Label" parent="." unique_id=1880492991]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -148.0
+offset_top = 67.0
+offset_right = 148.0
+offset_bottom = 99.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_bsort")
+theme_override_font_sizes/font_size = 32
+text = "press space to return to main menu"
