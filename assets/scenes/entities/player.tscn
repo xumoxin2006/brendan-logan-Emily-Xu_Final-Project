@@ -5,8 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://2ueeesmyd7b3" path="res://assets/sprites/player/player_jump.png" id="3_8sknh"]
 [ext_resource type="Texture2D" uid="uid://s3bc2mhx7bvu" path="res://assets/sprites/player/player_walk.png" id="3_14505"]
 [ext_resource type="AudioStream" uid="uid://btgtnax3efrje" path="res://assets/audio/sfx/footstep_grass.mp3" id="5_0hrit"]
-[ext_resource type="Texture2D" uid="uid://bm3poirp516l" path="res://assets/sprites/hp.png" id="5_8sknh"]
-[ext_resource type="Texture2D" uid="uid://c7pkro21c7xch" path="res://assets/sprites/hp_empty.png" id="6_0gfpk"]
+[ext_resource type="Texture2D" uid="uid://bm3poirp516l" path="res://assets/sprites/player/hp.png" id="5_8sknh"]
+[ext_resource type="Texture2D" uid="uid://c7pkro21c7xch" path="res://assets/sprites/player/hp_empty.png" id="6_0gfpk"]
 [ext_resource type="AudioStream" uid="uid://bg01ihv5lu24j" path="res://assets/audio/sfx/player_jump.mp3" id="8_o5c66"]
 [ext_resource type="AudioStream" uid="uid://cqy1vodwrpsti" path="res://assets/audio/sfx/player_hurt.mp3" id="9_tc801"]
 

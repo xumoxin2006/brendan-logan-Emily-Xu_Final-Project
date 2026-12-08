@@ -1,12 +1,12 @@
 [gd_scene format=4 uid="uid://osxj7udgkfnb"]
 
-[ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/background.tscn" id="1_8x83i"]
+[ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/environment/background.tscn" id="1_8x83i"]
 [ext_resource type="TileSet" uid="uid://bujft55lvbrwt" path="res://assets/resources/tileset.tres" id="2_fdec0"]
-[ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="3_3orcu"]
-[ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="4_3orcu"]
-[ext_resource type="PackedScene" uid="uid://clq407810rs7k" path="res://assets/scenes/pincher.tscn" id="5_xi8ja"]
-[ext_resource type="PackedScene" uid="uid://4jlh8qwf4lpn" path="res://assets/scenes/ability.tscn" id="6_sks3h"]
-[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/tutorial_text.tscn" id="7_d36mf"]
+[ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/entities/player.tscn" id="3_3orcu"]
+[ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/environment/level_exit.tscn" id="4_3orcu"]
+[ext_resource type="PackedScene" uid="uid://clq407810rs7k" path="res://assets/scenes/entities/pincher.tscn" id="5_xi8ja"]
+[ext_resource type="PackedScene" uid="uid://4jlh8qwf4lpn" path="res://assets/scenes/environment/ability.tscn" id="6_sks3h"]
+[ext_resource type="PackedScene" uid="uid://bjvknm84iqm6g" path="res://assets/scenes/environment/tutorial_text.tscn" id="7_d36mf"]
 
 [node name="DashRoom" type="Node2D" unique_id=1439081638]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq6c2iiltq2pr"
-path="res://.godot/imported/double_jump.png-85feded0f52e03c104ea52240bb3397b.ctex"
+uid="uid://h7j7knt2pahn"
+path="res://.godot/imported/key.png-ace0af06aa86f11e3bca7b09db350a32.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/double_jump.png"
-dest_files=["res://.godot/imported/double_jump.png-85feded0f52e03c104ea52240bb3397b.ctex"]
+source_file="res://assets/sprites/environment/key.png"
+dest_files=["res://.godot/imported/key.png-ace0af06aa86f11e3bca7b09db350a32.ctex"]
 
 [params]
 

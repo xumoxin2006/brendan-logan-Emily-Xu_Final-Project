@@ -1,11 +1,11 @@
 [gd_scene format=4 uid="uid://hlkfbrv604r"]
 
-[ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/background.tscn" id="1_51fmg"]
+[ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/environment/background.tscn" id="1_51fmg"]
 [ext_resource type="TileSet" uid="uid://bujft55lvbrwt" path="res://assets/resources/tileset.tres" id="2_cv745"]
-[ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="3_c0r4w"]
-[ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="3_cv745"]
-[ext_resource type="PackedScene" uid="uid://bt1e7bj3jmkx6" path="res://assets/scenes/flying_pincher.tscn" id="4_ryj2d"]
-[ext_resource type="PackedScene" uid="uid://clq407810rs7k" path="res://assets/scenes/pincher.tscn" id="5_p5tne"]
+[ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/entities/player.tscn" id="3_c0r4w"]
+[ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/environment/level_exit.tscn" id="3_cv745"]
+[ext_resource type="PackedScene" uid="uid://bt1e7bj3jmkx6" path="res://assets/scenes/entities/flying_pincher.tscn" id="4_ryj2d"]
+[ext_resource type="PackedScene" uid="uid://clq407810rs7k" path="res://assets/scenes/entities/pincher.tscn" id="5_p5tne"]
 
 [node name="End" type="Node2D" unique_id=2087566617]
 

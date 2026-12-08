@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://4jlh8qwf4lpn"]
 
 [ext_resource type="Script" uid="uid://274dlg72g0n1" path="res://assets/scripts/ability.gd" id="1_s3fsb"]
-[ext_resource type="Texture2D" uid="uid://coyclrwiouuam" path="res://assets/sprites/dash.png" id="3_jc22j"]
+[ext_resource type="Texture2D" uid="uid://coyclrwiouuam" path="res://assets/sprites/environment/dash.png" id="2_k7gbv"]
 [ext_resource type="Texture2D" uid="uid://b171ylbkeg5xl" path="res://assets/resources/light.webp" id="4_esa8w"]
-[ext_resource type="Texture2D" uid="uid://bq6c2iiltq2pr" path="res://assets/sprites/double_jump.png" id="4_lagu1"]
+[ext_resource type="Texture2D" uid="uid://bq6c2iiltq2pr" path="res://assets/sprites/environment/double_jump.png" id="4_lagu1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0bojm"]
 size = Vector2(120, 120)
@@ -24,7 +24,7 @@ shape = SubResource("RectangleShape2D_0bojm")
 [node name="DashSprite" type="Sprite2D" parent="." unique_id=1296642579]
 visible = false
 scale = Vector2(0.7, 0.7)
-texture = ExtResource("3_jc22j")
+texture = ExtResource("2_k7gbv")
 
 [node name="DoubleJumpSprite" type="Sprite2D" parent="." unique_id=436724650]
 visible = false

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://coyclrwiouuam"
-path="res://.godot/imported/dash.png-e3cecc70e022abb28b761e29cbf01a02.ctex"
+uid="uid://clwq76m44s0mi"
+path="res://.godot/imported/dandelion.png-df3c5acfd684ec93c708325caa28903d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/dash.png"
-dest_files=["res://.godot/imported/dash.png-e3cecc70e022abb28b761e29cbf01a02.ctex"]
+source_file="res://assets/sprites/environment/dandelion.png"
+dest_files=["res://.godot/imported/dandelion.png-df3c5acfd684ec93c708325caa28903d.ctex"]
 
 [params]
 

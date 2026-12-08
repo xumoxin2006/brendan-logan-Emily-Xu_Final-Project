@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cyi4g28r8rlyk"]
 
-[ext_resource type="Texture2D" uid="uid://clwq76m44s0mi" path="res://assets/sprites/dandelion.png" id="1_w7rmq"]
-[ext_resource type="Script" uid="uid://dxgyydlgt6kog" path="res://assets/scripts/dandelion.gd" id="2_f0o8k"]
-[ext_resource type="Texture2D" uid="uid://b171ylbkeg5xl" path="res://assets/resources/light.webp" id="3_28jsw"]
+[ext_resource type="Script" uid="uid://dxgyydlgt6kog" path="res://assets/scripts/dandelion.gd" id="1_ralw1"]
+[ext_resource type="Texture2D" uid="uid://clwq76m44s0mi" path="res://assets/sprites/environment/dandelion.png" id="2_nlox0"]
+[ext_resource type="Texture2D" uid="uid://b171ylbkeg5xl" path="res://assets/resources/light.webp" id="3_o03aj"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_0bojm"]
 
@@ -12,15 +12,15 @@ _data = [Vector2(0, 67.83624), 0.0, 0.0, 0, 0, Vector2(1, 87.719284), 0.0, 0.0, 
 point_count = 2
 
 [node name="Dandelion" type="Node2D" unique_id=2146177172]
-script = ExtResource("2_f0o8k")
+script = ExtResource("1_ralw1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1763580230]
-texture = ExtResource("1_w7rmq")
+texture = ExtResource("2_nlox0")
 
 [node name="Light" type="Sprite2D" parent="." unique_id=724451286]
 modulate = Color(1, 1, 1, 0.15686275)
 position = Vector2(0, 2)
-texture = ExtResource("3_28jsw")
+texture = ExtResource("3_o03aj")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=839878126]
 collision_layer = 0

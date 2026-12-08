@@ -2,13 +2,15 @@ extends CharacterBody2D
 class_name Player;
 
 @export var hp: int = 3;
-@export var speed: float = 80;
+@export var speed: float = 75;
 @export var jump_speed: float = -200;
 @export var dash_speed: float = 130;
 @export var dash_lift: float = 70;
 @export var grounded_dash_damp: float = 50;
 @export var acceleration: float = 0.12;
 @export var deceleration: float = 0.3;
+@export var particle_velocity: float = 10;
+@export var particle_offset: float = 3;
 
 @onready var camera = $Camera2D;
 @onready var sprite = $AnimatedSprite2D
@@ -133,11 +135,11 @@ func platformer_movement(dt: float) -> void:
 		particles.emitting = true;
 		
 		if (velocity.x > 0):
-			particles.gravity.x = -10;
-			particles.position.x = -6;
+			particles.gravity.x = -particle_velocity;
+			particles.position.x = -particle_offset;
 		elif (velocity.x < 0):
-			particles.gravity.x = 10;
-			particles.position.x = 6;
+			particles.gravity.x = particle_velocity;
+			particles.position.x = particle_offset;
 	else:
 		particles.emitting = false;
 
@@ -190,8 +192,6 @@ func debug_show_coyote_time():
 		sprite.modulate = Color.AQUAMARINE;
 	else:
 		sprite.modulate = Color.WHITE;
-		
-		
 
 # Loop the footstep sound while the player is walking.
 # Stop playback when idle, airborne, dashing, or climbing.
