@@ -3,6 +3,7 @@
 [ext_resource type="AudioStream" uid="uid://c5c3a2r02w30s" path="res://assets/audio/BGM/gameplay_bgm.mp3" id="1_tf5ot"]
 [ext_resource type="Script" uid="uid://drsujtmca72rt" path="res://assets/scripts/music_manager.gd" id="2_bjhm4"]
 [ext_resource type="AudioStream" uid="uid://b0b1ot7j5u7b6" path="res://assets/audio/sfx/level_transition.mp3" id="3_bjhm4"]
+[ext_resource type="AudioStream" uid="uid://cdh4m4oh0lswh" path="res://assets/audio/sfx/key_pickup.mp3" id="4_6apbj"]
 
 [node name="MusicManager" type="AudioStreamPlayer" unique_id=1611480550]
 stream = ExtResource("1_tf5ot")
@@ -12,3 +13,6 @@ script = ExtResource("2_bjhm4")
 
 [node name="TransitionSFX" type="AudioStreamPlayer" parent="." unique_id=815193132]
 stream = ExtResource("3_bjhm4")
+
+[node name="KeyPickupSFX" type="AudioStreamPlayer" parent="." unique_id=978390285]
+stream = ExtResource("4_6apbj")
