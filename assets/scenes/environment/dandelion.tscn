@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cyi4g28r8rlyk"]
+
+[ext_resource type="Script" uid="uid://dxgyydlgt6kog" path="res://assets/scripts/dandelion.gd" id="1_ralw1"]
+[ext_resource type="Texture2D" uid="uid://clwq76m44s0mi" path="res://assets/sprites/environment/dandelion.png" id="2_nlox0"]
+[ext_resource type="Texture2D" uid="uid://b171ylbkeg5xl" path="res://assets/resources/light.webp" id="3_o03aj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0bojm"]
+
+[sub_resource type="Curve" id="Curve_0bojm"]
+_limits = [-200.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0, 67.83624), 0.0, 0.0, 0, 0, Vector2(1, 87.719284), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="Dandelion" type="Node2D" unique_id=2146177172]
+script = ExtResource("1_ralw1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1763580230]
+texture = ExtResource("2_nlox0")
+
+[node name="Light" type="Sprite2D" parent="." unique_id=724451286]
+modulate = Color(1, 1, 1, 0.15686275)
+position = Vector2(0, 2)
+texture = ExtResource("3_o03aj")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=839878126]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1809924079]
+shape = SubResource("CircleShape2D_0bojm")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1272900875]
+position = Vector2(150, -100)
+amount = 200
+lifetime = 10.0
+emission_shape = 3
+emission_rect_extents = Vector2(350, 100)
+direction = Vector2(3, 1)
+spread = 90.0
+gravity = Vector2(0, 10)
+linear_accel_curve = SubResource("Curve_0bojm")
+scale_amount_min = 0.8
+scale_amount_max = 1.2
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

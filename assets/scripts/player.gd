@@ -2,16 +2,19 @@ extends CharacterBody2D
 class_name Player;
 
 @export var hp: int = 3;
-@export var speed: float = 80;
+@export var speed: float = 75;
 @export var jump_speed: float = -200;
 @export var dash_speed: float = 130;
 @export var dash_lift: float = 70;
 @export var grounded_dash_damp: float = 50;
 @export var acceleration: float = 0.12;
 @export var deceleration: float = 0.3;
+@export var particle_velocity: float = 10;
+@export var particle_offset: float = 3;
 
 @onready var camera = $Camera2D;
 @onready var sprite = $AnimatedSprite2D
+@onready var particles = $CPUParticles2D;
 @onready var coyote_time = $CoyoteTime;
 @onready var dash_cooldown = $DashCooldown;
 @onready var dash_length = $DashLength;
@@ -35,8 +38,8 @@ var cur_decel: float = deceleration;
 func _ready() -> void:
 	add_to_group("player");
 	MusicManager.play_gameplay()
+	particles.emitting = false;
 
-	
 # Handle both single-point and multi-point damage.
 # Update the health UI and prevent damage during invincibility.
 func hurt(damage: int = 1):
@@ -64,7 +67,6 @@ func hurt(damage: int = 1):
 
 	iframes = true
 	iframe_timer.start()
-
 
 func platformer_movement(dt: float) -> void:
 	if not is_on_floor():
@@ -128,6 +130,18 @@ func platformer_movement(dt: float) -> void:
 		velocity.y = 0;
 	else:
 		cur_decel = deceleration;
+		
+	if (is_on_floor() and abs(velocity.x) > 10):
+		particles.emitting = true;
+		
+		if (velocity.x > 0):
+			particles.gravity.x = -particle_velocity;
+			particles.position.x = -particle_offset;
+		elif (velocity.x < 0):
+			particles.gravity.x = particle_velocity;
+			particles.position.x = particle_offset;
+	else:
+		particles.emitting = false;
 
 func climb_movement() -> void:
 	# allows player to jump off ladder
@@ -178,8 +192,6 @@ func debug_show_coyote_time():
 		sprite.modulate = Color.AQUAMARINE;
 	else:
 		sprite.modulate = Color.WHITE;
-		
-		
 
 # Loop the footstep sound while the player is walking.
 # Stop playback when idle, airborne, dashing, or climbing.

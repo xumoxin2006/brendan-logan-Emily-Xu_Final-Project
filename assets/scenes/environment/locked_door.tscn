@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dt62wcoqxsp3y"]
 
 [ext_resource type="Script" uid="uid://b8rot8qk4nuth" path="res://assets/scripts/locked_door.gd" id="1_4d1j2"]
-[ext_resource type="Texture2D" uid="uid://bhdvq4qumnht" path="res://assets/sprites/door.png" id="2_vj1b0"]
+[ext_resource type="Texture2D" uid="uid://bhdvq4qumnht" path="res://assets/sprites/environment/door.png" id="2_vj1b0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vj1b0"]
 animations = [{
@@ -17,7 +17,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_raxmx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8phts"]
-size = Vector2(75, 117)
+size = Vector2(44, 117)
 
 [node name="LockedDoor" type="StaticBody2D" unique_id=250973832]
 script = ExtResource("1_4d1j2")
@@ -34,5 +34,5 @@ shape = SubResource("RectangleShape2D_raxmx")
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Detection" unique_id=256003935]
-position = Vector2(1.5, 1.5)
+position = Vector2(0, 1.5)
 shape = SubResource("RectangleShape2D_8phts")

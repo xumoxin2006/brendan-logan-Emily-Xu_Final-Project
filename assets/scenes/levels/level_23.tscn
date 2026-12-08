@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://cfvnfydyopshj"]
 
-[ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/background.tscn" id="1_lal18"]
+[ext_resource type="PackedScene" uid="uid://b4m547hnpk03r" path="res://assets/scenes/environment/background.tscn" id="1_lal18"]
 [ext_resource type="TileSet" uid="uid://bujft55lvbrwt" path="res://assets/resources/tileset.tres" id="2_qy40g"]
-[ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/level_exit.tscn" id="3_qy40g"]
-[ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/player.tscn" id="4_376hj"]
+[ext_resource type="PackedScene" uid="uid://hlyn2dpkq40n" path="res://assets/scenes/environment/level_exit.tscn" id="3_qy40g"]
+[ext_resource type="PackedScene" uid="uid://dvgpsmhvy6pdh" path="res://assets/scenes/entities/player.tscn" id="4_376hj"]
 
 [node name="MiddleStem" type="Node2D" unique_id=1544935059]
 
