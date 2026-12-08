@@ -12,6 +12,7 @@ class_name Player;
 
 @onready var camera = $Camera2D;
 @onready var sprite = $AnimatedSprite2D
+@onready var particles = $CPUParticles2D;
 @onready var coyote_time = $CoyoteTime;
 @onready var dash_cooldown = $DashCooldown;
 @onready var dash_length = $DashLength;
@@ -35,8 +36,8 @@ var cur_decel: float = deceleration;
 func _ready() -> void:
 	add_to_group("player");
 	MusicManager.play_gameplay()
+	particles.emitting = false;
 
-	
 # Handle both single-point and multi-point damage.
 # Update the health UI and prevent damage during invincibility.
 func hurt(damage: int = 1):
@@ -64,7 +65,6 @@ func hurt(damage: int = 1):
 
 	iframes = true
 	iframe_timer.start()
-
 
 func platformer_movement(dt: float) -> void:
 	if not is_on_floor():
@@ -128,6 +128,18 @@ func platformer_movement(dt: float) -> void:
 		velocity.y = 0;
 	else:
 		cur_decel = deceleration;
+		
+	if (is_on_floor() and abs(velocity.x) > 10):
+		particles.emitting = true;
+		
+		if (velocity.x > 0):
+			particles.gravity.x = -10;
+			particles.position.x = -6;
+		elif (velocity.x < 0):
+			particles.gravity.x = 10;
+			particles.position.x = 6;
+	else:
+		particles.emitting = false;
 
 func climb_movement() -> void:
 	# allows player to jump off ladder

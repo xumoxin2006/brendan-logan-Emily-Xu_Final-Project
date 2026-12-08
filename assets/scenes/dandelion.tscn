@@ -5,6 +5,11 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_0bojm"]
 
+[sub_resource type="Curve" id="Curve_0bojm"]
+_limits = [-200.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0, 67.83624), 0.0, 0.0, 0, 0, Vector2(1, 87.719284), 0.0, 0.0, 0, 0]
+point_count = 2
+
 [node name="Dandelion" type="Node2D" unique_id=2146177172]
 script = ExtResource("2_f0o8k")
 
@@ -17,5 +22,18 @@ collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1809924079]
 shape = SubResource("CircleShape2D_0bojm")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1272900875]
+position = Vector2(150, -100)
+amount = 200
+lifetime = 10.0
+emission_shape = 3
+emission_rect_extents = Vector2(350, 100)
+direction = Vector2(3, 1)
+spread = 90.0
+gravity = Vector2(0, 10)
+linear_accel_curve = SubResource("Curve_0bojm")
+scale_amount_min = 0.8
+scale_amount_max = 1.2
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
