@@ -5,10 +5,6 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_0bojm"]
 
-[sub_resource type="Gradient" id="Gradient_g24oa"]
-offsets = PackedFloat32Array(0, 0.47668394, 1)
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.54901963, 1, 1, 1, 0)
-
 [node name="Dandelion" type="Node2D" unique_id=2146177172]
 script = ExtResource("2_f0o8k")
 
@@ -21,20 +17,5 @@ collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1809924079]
 shape = SubResource("CircleShape2D_0bojm")
-
-[node name="SeedParticles" type="CPUParticles2D" parent="." unique_id=1120158945]
-amount = 16
-lifetime = 4.0
-preprocess = 4.0
-randomness = 0.3
-emission_shape = 1
-emission_sphere_radius = 12.0
-direction = Vector2(1, -0.5)
-gravity = Vector2(0, -2)
-initial_velocity_min = 8.0
-initial_velocity_max = 18.0
-scale_amount_min = 0.8
-scale_amount_max = 1.5
-color_ramp = SubResource("Gradient_g24oa")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
