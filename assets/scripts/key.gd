@@ -39,6 +39,8 @@ func _on_body_entered(body: Node2D) -> void:
 	collected = true
 
 	Globals.collect_key(key_id)
+	
+	MusicManager.play_key_pickup()
 
 	print("Key collected: ", key_id)
 

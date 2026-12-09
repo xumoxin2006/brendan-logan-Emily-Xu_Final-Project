@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b05youkj2qj3d" path="res://assets/sprites/backgrounds/main_menu_background.png" id="1_54wso"]
 [ext_resource type="Script" uid="uid://w121nqew6dj0" path="res://assets/scripts/end_screen.gd" id="1_bsort"]
 [ext_resource type="FontFile" uid="uid://g1o1s1775fje" path="res://assets/fonts/pirkkala.ttf" id="2_bsort"]
+[ext_resource type="AudioStream" uid="uid://hexi1syk1gn1" path="res://assets/audio/BGM/victory_bgm.mp3" id="4_qoysf"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qoysf"]
 texture = ExtResource("1_54wso")
@@ -64,3 +65,6 @@ grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_bsort")
 theme_override_font_sizes/font_size = 32
 text = "press space to return to main menu"
+
+[node name="VictoryBGM" type="AudioStreamPlayer" parent="." unique_id=1691615226]
+stream = ExtResource("4_qoysf")
