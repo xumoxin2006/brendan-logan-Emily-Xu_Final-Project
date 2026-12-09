@@ -13,7 +13,7 @@ point_count = 2
 
 [sub_resource type="Gradient" id="Gradient_g24oa"]
 offsets = PackedFloat32Array(0, 0.47668394, 1)
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.54901963, 1, 1, 1, 0)
+colors = PackedColorArray(1, 0.9764706, 0.9098039, 1, 1, 0.9764706, 0.9098039, 0.54901963, 1, 0.9764706, 0.9098039, 0)
 
 [node name="Dandelion" type="Node2D" unique_id=2146177172]
 script = ExtResource("1_ralw1")
